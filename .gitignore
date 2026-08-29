@@ -1,0 +1,5 @@
+dados.db
+wal.log
+index.btree
+*.tmp
+__pycache__/
